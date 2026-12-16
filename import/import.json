@@ -1,0 +1,263 @@
+[
+ {
+  "name": "Samsung Galaxy S23 Ultra 12/512",
+  "brand": "Samsung",
+  "category": "Phone",
+  "pta": "PTA",
+  "price": 0,
+  "description": "Official PTA \u00b7 12GB RAM \u00b7 512GB \u00b7 6.8\" 120Hz AMOLED \u00b7 200MP camera \u00b7 S Pen \u00b7 Snapdragon 8 Gen 2",
+  "image": "samsung-galaxy-s23-ultra-12-512.jpg"
+ },
+ {
+  "name": "iPhone 11",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "64 / 128 / 256GB \u00b7 6.1\" LCD \u00b7 A13 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-11.jpg"
+ },
+ {
+  "name": "iPhone 11 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "64 / 256 / 512GB \u00b7 5.8\" OLED \u00b7 A13 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-11-pro.jpg"
+ },
+ {
+  "name": "iPhone 11 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "64 / 256 / 512GB \u00b7 6.5\" OLED \u00b7 A13 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-11-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 12 mini",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "64 / 128 / 256GB \u00b7 5.4\" OLED \u00b7 A14 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-12-mini.jpg"
+ },
+ {
+  "name": "iPhone 12",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "64 / 128 / 256GB \u00b7 6.1\" OLED \u00b7 A14 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-12.jpg"
+ },
+ {
+  "name": "iPhone 12 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A14 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-12-pro.jpg"
+ },
+ {
+  "name": "iPhone 12 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.7\" OLED \u00b7 A14 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-12-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 13 mini",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 5.4\" OLED \u00b7 A15 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-13-mini.jpg"
+ },
+ {
+  "name": "iPhone 13",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A15 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-13.jpg"
+ },
+ {
+  "name": "iPhone 13 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.1\" 120Hz OLED \u00b7 A15 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-13-pro.jpg"
+ },
+ {
+  "name": "iPhone 13 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.7\" 120Hz OLED \u00b7 A15 Bionic \u00b7 Triple 12MP",
+  "image": "iphone-13-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 14",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A15 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-14.jpg"
+ },
+ {
+  "name": "iPhone 14 Plus",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.7\" OLED \u00b7 A15 Bionic \u00b7 Dual 12MP",
+  "image": "iphone-14-plus.jpg"
+ },
+ {
+  "name": "iPhone 14 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.1\" 120Hz OLED \u00b7 A16 Bionic \u00b7 48MP triple",
+  "image": "iphone-14-pro.jpg"
+ },
+ {
+  "name": "iPhone 14 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.7\" 120Hz OLED \u00b7 A16 Bionic \u00b7 48MP triple",
+  "image": "iphone-14-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 15",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A16 Bionic \u00b7 48MP dual",
+  "image": "iphone-15.jpg"
+ },
+ {
+  "name": "iPhone 15 Plus",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.7\" OLED \u00b7 A16 Bionic \u00b7 48MP dual",
+  "image": "iphone-15-plus.jpg"
+ },
+ {
+  "name": "iPhone 15 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.1\" 120Hz OLED \u00b7 A17 Pro \u00b7 48MP triple",
+  "image": "iphone-15-pro.jpg"
+ },
+ {
+  "name": "iPhone 15 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256GB to 1TB \u00b7 6.7\" 120Hz OLED \u00b7 A17 Pro \u00b7 48MP triple",
+  "image": "iphone-15-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 16e",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A18 \u00b7 48MP",
+  "image": "iphone-16e.jpg"
+ },
+ {
+  "name": "iPhone 16",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.1\" OLED \u00b7 A18 \u00b7 48MP dual",
+  "image": "iphone-16.jpg"
+ },
+ {
+  "name": "iPhone 16 Plus",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128 / 256 / 512GB \u00b7 6.7\" OLED \u00b7 A18 \u00b7 48MP dual",
+  "image": "iphone-16-plus.jpg"
+ },
+ {
+  "name": "iPhone 16 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "128GB to 1TB \u00b7 6.3\" 120Hz OLED \u00b7 A18 Pro \u00b7 48MP triple",
+  "image": "iphone-16-pro.jpg"
+ },
+ {
+  "name": "iPhone 16 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256GB to 1TB \u00b7 6.9\" 120Hz OLED \u00b7 A18 Pro \u00b7 48MP triple",
+  "image": "iphone-16-pro-max.jpg"
+ },
+ {
+  "name": "iPhone 17",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256 / 512GB \u00b7 6.3\" 120Hz OLED \u00b7 A19 \u00b7 48MP dual",
+  "image": "iphone-17.jpg"
+ },
+ {
+  "name": "iPhone Air",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256GB to 1TB \u00b7 6.5\" 120Hz OLED \u00b7 A19 Pro \u00b7 48MP",
+  "image": "iphone-air.jpg"
+ },
+ {
+  "name": "iPhone 17 Pro",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256GB to 1TB \u00b7 6.3\" 120Hz OLED \u00b7 A19 Pro \u00b7 48MP triple",
+  "image": "iphone-17-pro.jpg"
+ },
+ {
+  "name": "iPhone 17 Pro Max",
+  "brand": "Apple",
+  "category": "Phone",
+  "pta": "Both",
+  "price": 0,
+  "description": "256GB to 2TB \u00b7 6.9\" 120Hz OLED \u00b7 A19 Pro \u00b7 48MP triple",
+  "image": "iphone-17-pro-max.jpg"
+ }
+]
